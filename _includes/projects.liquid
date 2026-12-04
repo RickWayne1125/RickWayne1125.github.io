@@ -41,9 +41,7 @@
             </div>
             {% if project.github_stars_count %}
               <div class="small mt-2">
-                <a href="{{ project.github }}/stargazers"
-                  ><i class="fa-solid fa-star" aria-hidden="true"></i> {{ project.github_stars_count }} stars</a
-                >
+                <span><i class="fa-solid fa-star" aria-hidden="true"></i> {{ project.github_stars_count }} stars</span>
                 <span class="text-muted">· {{ project.github_stars_checked }}</span>
               </div>
             {% elsif project.github_stars %}

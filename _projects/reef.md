@@ -38,7 +38,7 @@ Reef is open-source infrastructure for continually self-improving agents. It con
 <p>
   <a href="{{ page.github }}"><i class="fa-brands fa-github" aria-hidden="true"></i> Human-Agent-Society/reef</a>
   &nbsp;·&nbsp;
-  <a href="{{ page.github }}/stargazers"><i class="fa-solid fa-star" aria-hidden="true"></i> {{ page.github_stars_count }} stars</a>
+  <span><i class="fa-solid fa-star" aria-hidden="true"></i> {{ page.github_stars_count }} stars</span>
   <span class="text-muted">(as of {{ page.github_stars_checked }})</span>
 </p>
 
